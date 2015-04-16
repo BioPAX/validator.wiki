@@ -2,20 +2,21 @@
 
 _(We're still migrating wiki pages and docs from Sourceforge to here...)_
 
-[The BioPAX Validator](http://www.ncbi.nlm.nih.gov/pubmed/23918249) helps improve BioPAX data quality. It implements and checks many syntax and semantic [[rules|BioPAXRules]] and BioPAX best practices, which in most cases cannot be formally defined neither using OWL constraints nor - a rule definition language.  
-It was started by [Pathway Commons](http://www.pathwaycommons.org) team in 11/2008; and here are initial [[requirements and design|BioPAXValidatorRFC1]].
-The latest stable (official) version is available online at http://www.biopax.org/validator.
+[The BioPAX Validator](http://www.ncbi.nlm.nih.gov/pubmed/23918249) helps improve BioPAX data quality. It implements and checks many syntax and semantic [[rules and best practices|BioPAXRules]], which in most cases cannot be formally defined neither using OWL restrictions nor - any rule definition language.  
+In 11/2008, [Pathway Commons](http://www.pathwaycommons.org) team came up with the BioPAX Validator [[requirements and design|BioPAXValidatorRFC1]]. The first version was released in May 2009.
+
+For information about BioPAX ontology classes and properties, 
+please refer to the [specification](https://github.com/BioPAX/specification), [owldoc](http://biopax.github.io/owldoc/Level3/index.html), [webprotege](http://www.biopax.org/webprotege/).
 
 ## Availability
 
+* Official online version: http://www.biopax.org/validator
 * Bundled releases at http://www.biopax.org/downloads/validator/
-* Online version (the latest stable) is at http://www.biopax.org/validator
-* Old Validator 1.0 sources: cvs checkout http://biopax.cvs.sourceforge.net/viewvc/biopax/validator/
 * BioPAX Maven snapshots repository: http://www.biopax.org/m2repo/snapshots/
 * BioPAX Maven releases repository: http://www.biopax.org/m2repo/releases/
 * Auto-generated documentation (Maven site): http://www.biopax.org/m2site/ (_will be soon at http://biopax.github.io/validator/<version>_)
 
-Other software that might inspire biological pathway data validation:
+Other software that performs non-trivial data validation:
 * OWL2 Validator: http://owl.cs.manchester.ac.uk/validator/
 * PSI-MI 2.5 Validator: http://www.ebi.ac.uk/intact/validator/start.xhtml
 * RDF Validator: http://www.w3.org/RDF/Validator/
