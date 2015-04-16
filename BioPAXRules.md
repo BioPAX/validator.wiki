@@ -2,6 +2,9 @@
 
 Those marked with **`*`** require more discussion.
 
+For information about BioPAX ontology classes and properties, 
+please refer to the [specification](https://github.com/BioPAX/specification), [owldoc](http://biopax.github.io/owldoc/Level3/index.html), [webprotege](http://www.biopax.org/webprotege/).
+
 ## 1. Domain, Range and Cardinality 
 
 1.1 During OWL import, the validator converts most cardinality errors into "syntax errors" and does not stop (greedy behavior).
