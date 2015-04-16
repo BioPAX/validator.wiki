@@ -11,9 +11,9 @@ please refer to the [specification](https://github.com/BioPAX/specification), [o
 
 1.2 Cardinality rules that check min/max/exact (incl. 'functional') OWL property restrictions.
 
-1.2.1 Set organism for _ProteinReference_ (must be warning for generic PRs, i.e., those with _memberEntityReference_, and - error for non-generic PRs)
+1.2.1 Set organism for [_ProteinReference_](http://www.biopax.org/owldoc/Level3/classes/ProteinReference___1157453009.html) (must be warning for generic PRs, i.e., those with [_memberEntityReference_](http://www.biopax.org/owldoc/Level3/objectproperties/memberEntityReference___-183347625.html), and - error for non-generic PRs)
 
-1.2.2 Complex cellular location (it is convenient for users if the components of the complex also have the matching cellular location.)
+1.2.2 _Complex_ cellular location (it is convenient for users if the components of the complex also have the matching cellular location.)
 
 1.2.3 Rules that check inverse-functional property restriction.
 
@@ -108,26 +108,33 @@ please refer to the [specification](https://github.com/BioPAX/specification), [o
 
 3.2 _EvidenceCodeVocabulary_ -> BioCyc Evidence Ontology probably won't be part of MI because the groups unfortunately don't collaborate.  Also, because there are new evidence code CVs that are coming out every now and then, we should probably make this rule a 'warning' level, as not everyone will want to use, in practice, the CVs we recommend - MI "interaction detection method", "participant identification method", "feature detection method" children; Pathway Tools Evidence Ontology may also be used. It allows multiple terms, at least one should be from the recommended CV.
 
-3.3 _ExperimentalFormVocabulary_ -> PSI-MI: children of "participant identification method", "experimental role", "experimental preparation".
+3.3 _ExperimentalFormVocabulary_ -> PSI-MI: children of 
+["participant identification method"](http://www.ebi.ac.uk/ontology-lookup/?termId=MI%3A0002), 
+["experimental role"](http://www.ebi.ac.uk/ontology-lookup/?termId=MI%3A0495), 
+["experimental preparation"](http://www.ebi.ac.uk/ontology-lookup/?termId=MI%3A0346).
 
 3.4 * _SequenceModificationVocabulary_ >>>
 
-3.4.1 * For _Protein_, only covalent modifications at specific positions can be used. <del>, children of "biological feature"</del> Use PSI MOD ontology here.
+3.4.1 * For _Protein_, only covalent modifications at specific positions can be used <del>, children of "biological feature"</del>. Update: use PSI MOD ontology here; terms under 
+[MOD:01156](http://www.ebi.ac.uk/ontology-lookup/?termId=MOD%3A01156) and 
+[MOD:01157](http://www.ebi.ac.uk/ontology-lookup/?termId=MOD%3A01157) 
+(also because PSI-MI ["post translation modification"](http://www.ebi.ac.uk/ontology-lookup/?termId=MI%3A0120) terms are now obsolete and should no longer be used).
 
-3.4.2 For _Rna_ and _Dna_, it should not be from MI or MOD. Which CV to use for RNA and DNA? Sequence Ontology has some CV terms for DNA, e.g,. SO:0000306 is "methylated_base_feature", a child of "modified_base_site". We will continue searching for more CVs that are useful.
+3.4.2 For _Rna_ and _Dna_, it should not be from MI or MOD. Which CV to use for RNA and DNA? Sequence Ontology has some CV terms for DNA, e.g,. [SO:0000306](http://www.ebi.ac.uk/ontology-lookup/?termId=SO%3A0000306) is "methylated_base_feature", a child of "modified_base_site". We will continue searching for more CVs that are useful.
 
-3.5 _SequenceRegionVocabulary_ -> controlled vocabulary of sequence regions, such as !InterPro or Sequence Ontology (SO);
+3.5 _SequenceRegionVocabulary_ -> controlled vocabulary of sequence regions, such as InterPro or [Sequence Ontology](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=SO) (SO);
 
-3.6 _CellVocabulary_ -> Cell Type Ontology (CL).
+3.6 _CellVocabulary_ -> [Cell Type Ontology](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=CL) (CL).
 
-3.7 _InteractionVocabulary_ -> MI: "interaction type" branch.
+3.7 _InteractionVocabulary_ -> [MI: "interaction type"](http://www.ebi.ac.uk/ontology-lookup/?termId=MI%3A0190) branch.
 
-3.8 _RelationshipTypeVocabulary_ -> MI: "cross reference type" branch.
+3.8 _RelationshipTypeVocabulary_ -> [MI: "cross reference type" branch](http://www.ebi.ac.uk/ontology-lookup/?termId=MI%3A0353).
 
-3.9 _TissueVocabulary_ -> BRENDA Tissue Ontology (BTO).
+3.9 _TissueVocabulary_ -> [BRENDA Tissue Ontology](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=BTO) (BTO).
 
-3.10 _PhenotypeVocabulary_ - this is only the type, not the value (e.g. for a synthetic lethal interaction, the phenotype is "viability", specified by ID: PATO:0000169, "viability", not the value (specified by ID: PATO:0000718, "lethal (sensu genetics)".) 
-There may occur _patoData_ property. PATO:0001995 "organismal quality" term and its children; PATO:0000169 "viability" but no its children. [More?..]
+3.10 _PhenotypeVocabulary_ - this is only the type, not the value (e.g. for a synthetic lethal interaction, the phenotype is "viability", specified by ID: [PATO:0000169, "viability"](http://www.ebi.ac.uk/ontology-lookup/?termId=PATO%3A0000169), not the value (specified by 
+ID: [PATO:0000718, "lethal (sensu genetics)"](http://www.ebi.ac.uk/ontology-lookup/?termId=PATO%3A0000718).) 
+There may occur _patoData_ property. [PATO:0001995 "organismal quality"](http://www.ebi.ac.uk/ontology-lookup/?termId=PATO%3A0001995) term and its children; PATO:0000169 "viability" but no its children. [TODO: more?..]
 
 ## 4. Syntax
 
