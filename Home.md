@@ -70,4 +70,4 @@ important.
 |BioPAX Validator 3.0.1 Release | April 2013 |TODO: fix bugs; improve validating of multiple large files (from a directory)|
 |BioPAX Validator 3.0.2 Release | Summer 2013 | [done]|
 |BioPAX Validator 3.0.3 Release | December 2013 | [done]|
-|BioPAX Validator 4 | in 2015 | migrate to GitHub, add JSON support, enable CORS, and more web services (extend the web api); use Pathway Commons and other external resources to, e.g., suggest/fix CV terms, infer some BioPAX properties, etc.|
+
